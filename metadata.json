@@ -1,0 +1,8 @@
+{
+  "name": "JARVIS Neural Core Web Preview",
+  "description": "Interactive Three.js Obsidian Gyro-Matrix 3D core and 7-screen responsive HUD preview for JARVIS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
